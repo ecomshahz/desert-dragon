@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#F0EDE5"/>
+    </linearGradient>
+    <linearGradient id="og-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00551C"/>
+      <stop offset="50%" stop-color="#007E3C"/>
+      <stop offset="100%" stop-color="#00984C"/>
+    </linearGradient>
+    <pattern id="og-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#00551C" stroke-width="0.5" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <rect width="1200" height="630" fill="url(#og-grid)"/>
+  <text x="80" y="180" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#00551C" letter-spacing="3">KINGDOM OF SAUDI ARABIA · LICENSED OPERATOR</text>
+  <text x="80" y="280" font-family="system-ui, sans-serif" font-size="64" font-weight="600" fill="#0F1419" letter-spacing="-1">The Kingdom's</text>
+  <text x="80" y="360" font-family="system-ui, sans-serif" font-size="64" font-weight="600" fill="url(#og-accent)" letter-spacing="-1">AI Compute Backbone.</text>
+  <text x="80" y="450" font-family="system-ui, sans-serif" font-size="22" fill="#5A5C66">187 MW · Tier III certified · Immersion + DTC cooling · Vision 2030 aligned</text>
+  <line x1="80" y1="510" x2="240" y2="510" stroke="#00551C" stroke-width="3"/>
+  <text x="80" y="560" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#0F1419" letter-spacing="2">DESERT DRAGON DATA CENTERS</text>
+</svg>

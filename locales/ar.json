@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "platform": "المنصة",
+    "solutions": "الحلول",
+    "industries": "القطاعات",
+    "company": "الشركة",
+    "insights": "رؤى",
+    "reserveCapacity": "احجز سعتك",
+    "switchLanguage": "EN / AR"
+  },
+  "hero": {
+    "kicker": "المملكة العربية السعودية · مشغل مرخص",
+    "headline": "العمود الفقري للحوسبة بالذكاء الاصطناعي في المملكة.",
+    "subhead": "تبريد بالغمر والتبريد المباشر للشريحة معتمد من المستوى الثالث. ١٨٧ ميجاوات. مصمم من الأساس لوحدات معالجة الرسومات التي ستدرّب مستقبل المملكة العربية السعودية.",
+    "ctaPrimary": "احجز سعتك",
+    "ctaSecondary": "خذ جولة افتراضية ٣٦٠°",
+    "_TODO": "Remaining strings to be translated by certified Arabic copywriter."
+  },
+  "trust": {
+    "label": "معتمد. مدقق. متوائم.",
+    "_TODO": "Certification names typically retained in Latin abbreviations; final treatment per Arabic editorial review."
+  },
+  "footer": {
+    "copyright": "جميع الحقوق محفوظة.",
+    "tagline": "معتمد المستوى الثالث · متوائم مع رؤية ٢٠٣٠"
+  }
+}

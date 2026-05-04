@@ -1,0 +1,38 @@
+# Desert Dragon Data Centers
+
+> The Kingdom of Saudi Arabia's first AI-native, immersion and direct-to-chip cooled hyperscale data center platform. $2.5B committed. 187 MW. Tier III certified across Design, Constructed Facility, and Operations. Vision 2030 aligned.
+
+Desert Dragon Data Centers is a Saudi-owned hyperscale data center operator headquartered in Riyadh. We design, build, and operate immersion-cooled, direct-to-chip cooled, and air-cooled facilities for hyperscaler wholesale customers, sovereign government clients, AI compute buyers, and enterprise colocation tenants across the Kingdom.
+
+## Key URLs
+
+- [Homepage](https://dragon-datacenter.com): Overview of the platform, hero metrics, customer proof
+- [Immersion Cooling](https://dragon-datacenter.com/platform/immersion-cooling): Up to 100 kW per rack, PUE 1.05, zero water consumption
+- [Direct-to-Chip Cooling](https://dragon-datacenter.com/platform/direct-to-chip): Up to 80 kW per rack, PUE 1.12
+- [Air-Cooled Halls](https://dragon-datacenter.com/platform/air-cooled): Hyperscale-grade air, 8–20 kW racks, Tier III
+- [Power Architecture](https://dragon-datacenter.com/platform/power): 187 MW, N+1 utility feeds, 2N UPS option
+- [Network Fabric](https://dragon-datacenter.com/platform/network): Carrier-neutral MMR, AI fabric for InfiniBand and RoCE
+- [Finblade AI Operations](https://dragon-datacenter.com/platform/finblade): Proprietary DCIM, predictive maintenance, ESG reporting
+- [Hyperscale Wholesale](https://dragon-datacenter.com/solutions/hyperscale): 1 MW to 50+ MW build-to-suit
+- [AI Compute (GPU-aaS)](https://dragon-datacenter.com/solutions/ai-compute): NVIDIA H100/H200/B200 clusters
+- [Sovereign Colocation](https://dragon-datacenter.com/solutions/sovereign): Air-gapped, NCA-aligned, Saudi-cleared operations option
+- [Capacity Calculator](https://dragon-datacenter.com/calculator): Live MW/MWh/CO₂/TCO modeling
+- [360° Tour](https://dragon-datacenter.com/tour): Eight-stop virtual facility tour
+- [Insights](https://dragon-datacenter.com/insights): Engineering, market analysis, sustainability, company perspectives
+- [Leadership](https://dragon-datacenter.com/company/leadership): Executive team and strategic advisors
+- [Contact](https://dragon-datacenter.com/contact): Smart-routed inquiry form
+
+## Headquarters
+
+King Fahad Road, Olaya District, Riyadh 11421, Kingdom of Saudi Arabia
+
+## Compliance and certifications
+
+- Uptime Institute Tier III · Design
+- Uptime Institute Tier III · Constructed Facility
+- Uptime Institute Tier III · Operations
+- ISO 27001
+- LEED Aligned
+- SAMA Compliant (financial services)
+- NCA Cybersecurity Framework
+- Vision 2030 Aligned

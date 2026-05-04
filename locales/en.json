@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "platform": "Platform",
+    "solutions": "Solutions",
+    "industries": "Industries",
+    "company": "Company",
+    "insights": "Insights",
+    "reserveCapacity": "Reserve Capacity",
+    "switchLanguage": "EN / AR"
+  },
+  "hero": {
+    "kicker": "Kingdom of Saudi Arabia · Licensed Operator",
+    "headline": "The Kingdom's AI Compute Backbone.",
+    "subhead": "Tier III-certified immersion and direct-to-chip cooling. 187 megawatts. Engineered from silicon up for the GPUs that will train Saudi Arabia's future.",
+    "ctaPrimary": "Reserve Capacity",
+    "ctaSecondary": "Take the 360° Tour",
+    "metrics": {
+      "mw": "MW deployed + committed",
+      "racks": "high-density racks",
+      "density": "kW per rack",
+      "uptime": "guaranteed uptime"
+    }
+  },
+  "trust": {
+    "label": "Certified. Audited. Aligned.",
+    "items": [
+      "Uptime Tier III Design",
+      "Tier III Constructed Facility",
+      "Tier III Operations",
+      "LEED Aligned",
+      "ISO 27001",
+      "SAMA Compliant",
+      "NCA Cybersecurity Framework",
+      "Vision 2030 Aligned"
+    ]
+  },
+  "footer": {
+    "copyright": "All rights reserved.",
+    "tagline": "Tier III Certified · Vision 2030 Aligned"
+  }
+}
